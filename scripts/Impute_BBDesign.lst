@@ -1,0 +1,276 @@
+IVEware Setup Checker, Mon Oct  6 21:14:37 2025                                  1
+
+Setup listing:
+
+datain ../data/derived/synt_population ;
+dataout ../data/derived/imputed_samples all ;
+default categorical ;
+continuous birth_weight ;
+count anc_quality_score ;
+transfer IMPL_ OBS_ strata psu weight ;
+bounds anc_quality_score (>=0, <=10)  birth_weight(>=500, <=6000) ;
+by IMPL_ ;
+seed 102025 ;
+multiples 5 ;
+iterations 5 ;
+run ;
+IVEware Iterative Imputation Procedure, Mon Oct  6 21:24:46 2025                 1
+
+Imputation 1
+
+Variable                        Observed           Imputed    Double counted
+region                           2912250                 0                 0
+urban                            2912250                 0                 0
+child_sex                        2912250                 0                 0
+time_months_c6                   2912250                 0                 0
+is_alive                         2912250                 0                 0
+birth_order_spacing_c5           2905115              7135                 0
+birth_weight                     2377909            534341                 0
+preterm_birth                    2912250                 0                 0
+mage_birth_c3                    2912250                 0                 0
+meduc_c3                         2912250                 0                 0
+ethnicity_c3                     2912250                 0                 0
+any_substance_use                2506055            406195                 0
+wealth_index_c3                  2912250                 0                 0
+anc_quality_score                2153827            758423                 0
+
+Variable birth_order_spacing_c5
+                                Observed           Imputed          Combined
+                  Code       Freq    Per       Freq    Per       Freq    Per
+                     0    1236790  42.57       3573  50.08    1240363  42.59
+                     1     411404  14.16       1058  14.83     412462  14.16
+                     2     940834  32.39       2125  29.78     942959  32.38
+                     3     142860   4.92        140   1.96     143000   4.91
+                     4     173227   5.96        239   3.35     173466   5.96
+                 Total    2905115 100.00       7135 100.00    2912250 100.00
+
+Variable birth_weight
+                                Observed           Imputed          Combined
+                Number           2377909            534341           2912250
+               Minimum               500           501.627               500
+               Maximum              6000           5800.08              6000
+                  Mean           3160.21           3130.28           3154.72
+               Std Dev           610.776           623.773           613.291
+
+Variable any_substance_use
+                                Observed           Imputed          Combined
+                  Code       Freq    Per       Freq    Per       Freq    Per
+                     0    2256813  90.05     360119  88.66    2616932  89.86
+                     1     249242   9.95      46076  11.34     295318  10.14
+                 Total    2506055 100.00     406195 100.00    2912250 100.00
+
+Variable anc_quality_score
+                                Observed           Imputed          Combined
+                Number           2153827            758423           2912250
+               Minimum                 1                 0                 0
+               Maximum                10                10                10
+                  Mean           8.58202           7.85878           8.39367
+               Std Dev           1.20495           2.11832           1.53073
+IVEware Iterative Imputation Procedure, Mon Oct  6 21:24:46 2025                 2
+
+Imputation 2
+
+Variable                        Observed           Imputed    Double counted
+region                           2912250                 0                 0
+urban                            2912250                 0                 0
+child_sex                        2912250                 0                 0
+time_months_c6                   2912250                 0                 0
+is_alive                         2912250                 0                 0
+birth_order_spacing_c5           2905115              7135                 0
+birth_weight                     2377909            534341                 0
+preterm_birth                    2912250                 0                 0
+mage_birth_c3                    2912250                 0                 0
+meduc_c3                         2912250                 0                 0
+ethnicity_c3                     2912250                 0                 0
+any_substance_use                2506055            406195                 0
+wealth_index_c3                  2912250                 0                 0
+anc_quality_score                2153827            758423                 0
+
+Variable birth_order_spacing_c5
+                                Observed           Imputed          Combined
+                  Code       Freq    Per       Freq    Per       Freq    Per
+                     0    1236790  42.57       3595  50.39    1240385  42.59
+                     1     411404  14.16       1040  14.58     412444  14.16
+                     2     940834  32.39       2148  30.11     942982  32.38
+                     3     142860   4.92        118   1.65     142978   4.91
+                     4     173227   5.96        234   3.28     173461   5.96
+                 Total    2905115 100.00       7135 100.00    2912250 100.00
+
+Variable birth_weight
+                                Observed           Imputed          Combined
+                Number           2377909            534341           2912250
+               Minimum               500           504.667               500
+               Maximum              6000           5874.71              6000
+                  Mean           3160.21           3128.24           3154.34
+               Std Dev           610.776           624.918            613.52
+
+Variable any_substance_use
+                                Observed           Imputed          Combined
+                  Code       Freq    Per       Freq    Per       Freq    Per
+                     0    2256813  90.05     360247  88.69    2617060  89.86
+                     1     249242   9.95      45948  11.31     295190  10.14
+                 Total    2506055 100.00     406195 100.00    2912250 100.00
+
+Variable anc_quality_score
+                                Observed           Imputed          Combined
+                Number           2153827            758423           2912250
+               Minimum                 1                 0                 0
+               Maximum                10                10                10
+                  Mean           8.58202           7.86023           8.39405
+               Std Dev           1.20495           2.11626           1.52986
+IVEware Iterative Imputation Procedure, Mon Oct  6 21:24:46 2025                 3
+
+Imputation 3
+
+Variable                        Observed           Imputed    Double counted
+region                           2912250                 0                 0
+urban                            2912250                 0                 0
+child_sex                        2912250                 0                 0
+time_months_c6                   2912250                 0                 0
+is_alive                         2912250                 0                 0
+birth_order_spacing_c5           2905115              7135                 0
+birth_weight                     2377909            534341                 0
+preterm_birth                    2912250                 0                 0
+mage_birth_c3                    2912250                 0                 0
+meduc_c3                         2912250                 0                 0
+ethnicity_c3                     2912250                 0                 0
+any_substance_use                2506055            406195                 0
+wealth_index_c3                  2912250                 0                 0
+anc_quality_score                2153827            758423                 0
+
+Variable birth_order_spacing_c5
+                                Observed           Imputed          Combined
+                  Code       Freq    Per       Freq    Per       Freq    Per
+                     0    1236790  42.57       3574  50.09    1240364  42.59
+                     1     411404  14.16       1075  15.07     412479  14.16
+                     2     940834  32.39       2126  29.80     942960  32.38
+                     3     142860   4.92        133   1.86     142993   4.91
+                     4     173227   5.96        227   3.18     173454   5.96
+                 Total    2905115 100.00       7135 100.00    2912250 100.00
+
+Variable birth_weight
+                                Observed           Imputed          Combined
+                Number           2377909            534341           2912250
+               Minimum               500           507.614               500
+               Maximum              6000           5881.16              6000
+                  Mean           3160.21           3130.12           3154.69
+               Std Dev           610.776           625.524           613.619
+
+Variable any_substance_use
+                                Observed           Imputed          Combined
+                  Code       Freq    Per       Freq    Per       Freq    Per
+                     0    2256813  90.05     359772  88.57    2616585  89.85
+                     1     249242   9.95      46423  11.43     295665  10.15
+                 Total    2506055 100.00     406195 100.00    2912250 100.00
+
+Variable anc_quality_score
+                                Observed           Imputed          Combined
+                Number           2153827            758423           2912250
+               Minimum                 1                 0                 0
+               Maximum                10                10                10
+                  Mean           8.58202           7.86119            8.3943
+               Std Dev           1.20495           2.11698           1.53003
+IVEware Iterative Imputation Procedure, Mon Oct  6 21:24:46 2025                 4
+
+Imputation 4
+
+Variable                        Observed           Imputed    Double counted
+region                           2912250                 0                 0
+urban                            2912250                 0                 0
+child_sex                        2912250                 0                 0
+time_months_c6                   2912250                 0                 0
+is_alive                         2912250                 0                 0
+birth_order_spacing_c5           2905115              7135                 0
+birth_weight                     2377909            534341                 0
+preterm_birth                    2912250                 0                 0
+mage_birth_c3                    2912250                 0                 0
+meduc_c3                         2912250                 0                 0
+ethnicity_c3                     2912250                 0                 0
+any_substance_use                2506055            406195                 0
+wealth_index_c3                  2912250                 0                 0
+anc_quality_score                2153827            758423                 0
+
+Variable birth_order_spacing_c5
+                                Observed           Imputed          Combined
+                  Code       Freq    Per       Freq    Per       Freq    Per
+                     0    1236790  42.57       3621  50.75    1240411  42.59
+                     1     411404  14.16        989  13.86     412393  14.16
+                     2     940834  32.39       2169  30.40     943003  32.38
+                     3     142860   4.92        137   1.92     142997   4.91
+                     4     173227   5.96        219   3.07     173446   5.96
+                 Total    2905115 100.00       7135 100.00    2912250 100.00
+
+Variable birth_weight
+                                Observed           Imputed          Combined
+                Number           2377909            534341           2912250
+               Minimum               500           501.815               500
+               Maximum              6000           5857.33              6000
+                  Mean           3160.21           3130.61           3154.78
+               Std Dev           610.776           624.751           613.471
+
+Variable any_substance_use
+                                Observed           Imputed          Combined
+                  Code       Freq    Per       Freq    Per       Freq    Per
+                     0    2256813  90.05     359458  88.49    2616271  89.84
+                     1     249242   9.95      46737  11.51     295979  10.16
+                 Total    2506055 100.00     406195 100.00    2912250 100.00
+
+Variable anc_quality_score
+                                Observed           Imputed          Combined
+                Number           2153827            758423           2912250
+               Minimum                 1                 0                 0
+               Maximum                10                10                10
+                  Mean           8.58202           7.85859           8.39362
+               Std Dev           1.20495           2.11634           1.53003
+IVEware Iterative Imputation Procedure, Mon Oct  6 21:24:46 2025                 5
+
+Imputation 5
+
+Variable                        Observed           Imputed    Double counted
+region                           2912250                 0                 0
+urban                            2912250                 0                 0
+child_sex                        2912250                 0                 0
+time_months_c6                   2912250                 0                 0
+is_alive                         2912250                 0                 0
+birth_order_spacing_c5           2905115              7135                 0
+birth_weight                     2377909            534341                 0
+preterm_birth                    2912250                 0                 0
+mage_birth_c3                    2912250                 0                 0
+meduc_c3                         2912250                 0                 0
+ethnicity_c3                     2912250                 0                 0
+any_substance_use                2506055            406195                 0
+wealth_index_c3                  2912250                 0                 0
+anc_quality_score                2153827            758423                 0
+
+Variable birth_order_spacing_c5
+                                Observed           Imputed          Combined
+                  Code       Freq    Per       Freq    Per       Freq    Per
+                     0    1236790  42.57       3610  50.60    1240400  42.59
+                     1     411404  14.16       1016  14.24     412420  14.16
+                     2     940834  32.39       2144  30.05     942978  32.38
+                     3     142860   4.92        134   1.88     142994   4.91
+                     4     173227   5.96        231   3.24     173458   5.96
+                 Total    2905115 100.00       7135 100.00    2912250 100.00
+
+Variable birth_weight
+                                Observed           Imputed          Combined
+                Number           2377909            534341           2912250
+               Minimum               500           502.459               500
+               Maximum              6000           5907.21              6000
+                  Mean           3160.21           3129.62            3154.6
+               Std Dev           610.776           624.879           613.502
+
+Variable any_substance_use
+                                Observed           Imputed          Combined
+                  Code       Freq    Per       Freq    Per       Freq    Per
+                     0    2256813  90.05     359916  88.61    2616729  89.85
+                     1     249242   9.95      46279  11.39     295521  10.15
+                 Total    2506055 100.00     406195 100.00    2912250 100.00
+
+Variable anc_quality_score
+                                Observed           Imputed          Combined
+                Number           2153827            758423           2912250
+               Minimum                 1                 0                 0
+               Maximum                10                10                10
+                  Mean           8.58202           7.85938           8.39383
+               Std Dev           1.20495           2.11836           1.53069

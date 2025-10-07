@@ -1,0 +1,12 @@
+datain ../data/derived/synt_population ;
+dataout ../data/derived/imputed_samples all ;
+default categorical ;
+continuous birth_weight ;
+count anc_quality_score ;
+transfer IMPL_ OBS_ strata psu weight ;
+bounds anc_quality_score (>=0, <=10)  birth_weight(>=500, <=6000) ;
+by IMPL_ ; 
+seed 102025 ;
+multiples 5 ;
+iterations 5 ;
+run ;

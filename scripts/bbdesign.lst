@@ -1,0 +1,28 @@
+SRCware BBDesign, Mon Oct  6 21:07:34 2025                                       1
+
+Bayesian Bootstrap Finite Population
+
+Setup listing:
+
+title Bayesian Bootstrap Finite Population;
+datain ../data/derived/lhs0002;
+dataout ../data/derived/synt_population;
+stratum strata;
+cluster psu;
+weight weight;
+csamples 5;
+wsamples 5;
+seed 102025;
+SRCware BBDesign, Mon Oct  6 21:07:40 2025                                       1
+
+Bayesian Bootstrap Finite Population
+
+Results:
+
+Variables               17
+Observations         11649
+Strata                  63
+Clusters              3921
+Cluster samples          5
+Weight samples           5
+Syn pop size        116490

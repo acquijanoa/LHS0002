@@ -1,0 +1,6 @@
+load("/Users/alvaroquijano/Documentos/Research/LHS002/scripts/synt_population.rda")
+synt_population
+synt_population.rds
+synt_population.rda
+load("/Users/alvaroquijano/Documentos/Research/LHS002/scripts/synt_population.rda")
+data

@@ -1,0 +1,9 @@
+title Bayesian Bootstrap Finite Population;
+datain ../data/derived/lhs0002;
+dataout ../data/derived/synt_population;
+stratum strata;
+cluster psu;
+weight weight;
+csamples 5;
+wsamples 5;
+seed 102025;
